@@ -15,9 +15,9 @@ def _print(text=""):
 
 
 def show_header(settings):
-    _print("=" * 32)
+    _print(t(settings["lang"], "divider"))
     _print(t(settings["lang"], "title"))
-    _print("=" * 32)
+    _print(t(settings["lang"], "divider"))
 
 
 def show_help(settings):

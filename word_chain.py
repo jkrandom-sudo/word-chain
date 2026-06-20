@@ -33,6 +33,8 @@ def starts_with_required(word, previous):
 
 def valid_word(word, previous, used, difficulty):
     word = normalize_word(word)
+    if not word:
+        return False
     return len(word) >= 3 and word in word_bank(difficulty) and word not in used and starts_with_required(word, previous)
 
 
